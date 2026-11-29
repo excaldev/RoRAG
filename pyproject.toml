@@ -1,0 +1,14 @@
+[project]
+name = "rorag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain-chroma>=1.2.0",
+    "langchain-classic>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-ollama>=1.2.0",
+    "pypdf>=7.2.0",
+]
